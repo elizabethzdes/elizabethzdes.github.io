@@ -8,4 +8,4 @@ A personal portfolio website showcasing my Python and SQL projects, built with A
 * AI Tools
 ## Live Website
 [Open Website](elizabethzdes.github.io)
-Updated footer with contact details.
+Updated footer with contact details
